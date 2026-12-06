@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://caleaconnect.eu/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/en/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/confidentialitate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/confidentialitate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/ro/confidentialitate/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/confidentialitate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/juridisch/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/juridisch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/legal/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/informatii-legale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/juridisch/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/en/legal/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/juridisch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/legal/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/informatii-legale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/juridisch/"/>
+  </url>
+  <url>
+    <loc>https://caleaconnect.eu/ro/informatii-legale/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caleaconnect.eu/juridisch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caleaconnect.eu/en/legal/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://caleaconnect.eu/ro/informatii-legale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caleaconnect.eu/juridisch/"/>
+  </url>
+</urlset>
