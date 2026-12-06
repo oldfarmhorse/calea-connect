@@ -376,6 +376,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .case dt::before { content: ""; width: 0.5rem; height: 0.5rem; background: var(--orange); }
 .case dd { margin: 0; }
+.cases-outro { max-width: 46rem; margin: 2.75rem 0 0; }
 
 /* ---------- Over mij ---------- */
 .about { display: grid; grid-template-columns: minmax(0, 18rem) 1fr; gap: 3.5rem; align-items: start; }
